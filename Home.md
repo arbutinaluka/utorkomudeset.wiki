@@ -16,4 +16,4 @@ Razvoj aplikacije temelji se na analizi postojećih i predloženih poslovnih pro
 
 ## Razvojni tim
 
-Projekt razvija Dev Team @ DevClub i Informatičko-tehnološki sektor Studentske futsal lige „Utorkom u 10“.
+Projekt razvija Dev Team @ DevClub.
